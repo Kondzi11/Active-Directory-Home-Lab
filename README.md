@@ -186,7 +186,7 @@ To avoid users having to enter UNC paths manually, I configured a Group Policy P
 
 - **Path:** `User Configuration > Preferences > Windows Settings > Drive Maps`
 - **Action:** Update
-- **Location:** `\\WIN-SERVER\Sales_Data` *(replace `WIN-SERVER` with your server hostname if different)*
+- **Location:** `\\DC\Company_Shares\Sales_Data`
 - **Drive letter:** `S:`
 - **Reconnect:** Enabled
 
