@@ -153,7 +153,7 @@ SMB Share permissions were configured as `Everyone - Full Control`, while access
   - `SG_HR_Department` — Modify
   - `SG_Sales_Department`, `SG_Managers` — No Access
 
-- **`Management_Only`:**
+- **`Management_Data`:**
   - `SG_IT_Department` — Full Control
   - `SG_Managers` — Modify
   - `SG_Sales_Department`, `SG_HR_Department` — No Access
@@ -210,7 +210,7 @@ I tested the configuration from the Windows 11 client using accounts from differ
 
 - Signed in as a Sales user (`Ethan`) and confirmed that the `S:` drive was mapped automatically under **This PC**.
 - Confirmed that the Sales user had read/write access to the `Sales_Data` share.
-- Confirmed that attempts to access `HR_Data` and `Management_Only` were denied, as intended by the NTFS permissions.
+- Confirmed that attempt to access `Management Data` were denied, as intended by the NTFS permissions.
 
 ### Screenshots
 
